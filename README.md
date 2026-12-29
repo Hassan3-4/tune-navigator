@@ -12,11 +12,33 @@ Tested on VCM Editor 5.2.3. Not tested on 5.1.58 or on versions newer than 5.2.3
 
 ## Install
 
-Needs Windows, VCM Suite, [PowerShell 7](https://aka.ms/powershell) and Claude Code.
+**Easy way: let the AI install it.** Open Claude Code, or ChatGPT's coding agent (Codex), on your Windows PC. Paste this:
 
-1. Download this repository (Code > Download ZIP) and unzip it.
-2. Rename the unzipped `tune-navigator-main` folder to `tune-navigator` and move it into `C:\Users\<you>\.claude\skills`. `SKILL.md` must be directly inside `tune-navigator`.
-3. Open a tune in VCM Editor, start a new Claude session, and ask for a table.
+```text
+Install this skill for me: https://github.com/Hassan3-4/tune-navigator
+
+1. Put the whole repository in a folder named tune-navigator, with SKILL.md directly inside it:
+   - Claude Code: C:\Users\<me>\.claude\skills\tune-navigator
+   - ChatGPT / Codex: C:\Users\<me>\.agents\skills\tune-navigator
+   Use git clone, or download the ZIP if I don't have Git. If the folder already exists, ask me before replacing it.
+2. Check that PowerShell 7 (pwsh) is installed. If not, ask me before installing it.
+3. Tell me when it is done. Don't open or change any tune.
+```
+
+Then open a tune in VCM Editor, start a new chat, and ask: `open all the limiters`.
+
+The normal Claude and ChatGPT websites can't install it, because they can't reach the programs on your PC. It was built and tested with Claude Code. ChatGPT / Codex is not tested yet.
+
+You need Windows, HP Tuners VCM Suite and [PowerShell 7](https://aka.ms/powershell).
+
+<details>
+<summary>Install by hand</summary>
+
+1. Click Code > Download ZIP on this page and unzip it.
+2. Rename the `tune-navigator-main` folder to `tune-navigator`.
+3. Move it into the skills folder for your app, shown above. `SKILL.md` must be directly inside `tune-navigator`.
+
+</details>
 
 ## Faster answers
 
