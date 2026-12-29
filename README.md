@@ -6,9 +6,13 @@ A Claude skill for HP Tuners VCM Editor. Ask in normal words and Claude finds th
 
 If your car doesn't have something, it says so, why, and what is closest.
 
+## Version
+
+Tested on VCM Editor 5.2.3. Not tested on 5.1.58 or on versions newer than 5.2.3, but most features should work.
+
 ## Install
 
-Needs Windows, VCM Suite (tested with 5.2.3), [PowerShell 7](https://aka.ms/powershell) and Claude Code.
+Needs Windows, VCM Suite, [PowerShell 7](https://aka.ms/powershell) and Claude Code.
 
 1. Download this repository (Code > Download ZIP) and unzip it.
 2. Rename the unzipped `tune-navigator-main` folder to `tune-navigator` and move it into `C:\Users\<you>\.claude\skills`. `SKILL.md` must be directly inside `tune-navigator`.
@@ -40,3 +44,7 @@ Editing worked in our tests, but **saving has not been tested successfully**: on
 - VCM Scanner is not covered.
 
 Not made by, or connected with, HP Tuners. Share no `.hpt` files here: they can contain a VIN.
+
+## License
+
+[MIT](LICENSE)
